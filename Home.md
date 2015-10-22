@@ -1,4 +1,4 @@
-# Documentazione del progetto
+## Documentazione
 
 * [[Pagina requisiti]]
 * [[Schema database]]
