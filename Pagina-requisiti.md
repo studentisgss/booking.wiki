@@ -11,10 +11,11 @@
 
 * Visualizzazione pagina corso (con prenotazioni)
 * Prenotare aule esterne
-* Prenotazioni tramite richieste studenti (al rappresente o alla segreteria)
+* Prenotazioni tramite richieste studenti (al rappresentante o alla segreteria)
 * Notifica per email
+* Priorità/colorazioni per avvisi
 
 ## Extra extra
 
+* Utenti possono chiedere approvazione di attività
 * Prenotazione da rappresentanti di corso
-* 
