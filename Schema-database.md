@@ -1,0 +1,1 @@
+[[foto-schema-db.jpg]]
