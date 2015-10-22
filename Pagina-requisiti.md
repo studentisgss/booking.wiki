@@ -6,6 +6,7 @@
 * Prenotazioni con approvazione per Aula Magna
 * Autenticazione Shibboleth
 * Avvisi sulla schermata
+* Controllo e avviso per evitare prenotazioni sovrapposte
 
 ## Extra
 
