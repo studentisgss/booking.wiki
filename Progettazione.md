@@ -1,2 +1,2 @@
-Schema del database:
+## Schema del database
 [[foto-schema-db.jpg]]
