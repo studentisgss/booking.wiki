@@ -1,1 +1,2 @@
 - Usiamo python3
+- Utilizziamo lo standard pep8 per le indentazioni, gli spazi, eccetera
