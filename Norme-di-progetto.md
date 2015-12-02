@@ -1,2 +1,2 @@
-- Usiamo python3
-- Utilizziamo lo standard pep8 per le indentazioni, gli spazi, eccetera
+- Usiamo Python versione 3
+- Utilizziamo lo stile [PEP 8](https://www.python.org/dev/peps/pep-0008/) per le indentazioni, gli spazi, eccetera
