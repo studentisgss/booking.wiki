@@ -11,3 +11,5 @@ I commenti possono essere sia in inglese che italiano, ma l'inglese è preferibi
 Per adesso teniamo in inglese tutte le stringhe hard-coded nei modelli. Cioè, la versione "leggibile" dei permessi e dei campi dei modelli.
 
 Nella documentazione è preferibile non fare riferimento a cose/posti specifici della Galileiana. In questo modo, se in futuro la cosa/luogo riferita dovesse cambiare (ad esempio, il collegio) non ci saranno inconsistenze. Inoltre, in questo modo il software è comprensibile e utilizzabile anche da chi non conosce la Galileiana.
+
+Per usare i caratteri accentati `àèìòù...` in un file Python bisogna inserire `# -*- coding: utf-8 -*-` all'inizio del file. Non usare l'apostrofo `a' e' i'...` al posto del giusto accento.
