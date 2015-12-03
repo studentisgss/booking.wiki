@@ -14,7 +14,7 @@ Ultima versione di Django (noi usiamo la 1.8.*) tramite pip:
 
 ### Inizializzare il database
 
-Eseguire:
+Spostarsi nella cartella del progetto ed eseguire:
 
 `python3 manage.py makemigrations`
 
