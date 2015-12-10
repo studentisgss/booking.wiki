@@ -31,3 +31,5 @@ Create utente amministratore:
 `python3 manage.py runserver`
 
 Il server sarà accessibile al link http://127.0.0.1:8000/
+
+Per l'accesso come amministratore il link è http://127.0.0.1:8000/admin
