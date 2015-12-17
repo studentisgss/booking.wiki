@@ -1,3 +1,4 @@
+## Creazione branch
 - Scaricare il repository
 ```
 git clone git@github.com:studentisgss/booking.git
@@ -51,7 +52,7 @@ git checkout master
 - Aprire l'[elenco delle branch su Github](https://github.com/studentisgss/booking/branches)
 - Aprire una [_pull request_](https://help.github.com/articles/creating-a-pull-request/) relativa all nuova branch per far vedere agli altri cosa è stato fatto
 
-
+## Modifiche
 Molto probabilmente sarà necessario apportare delle modifiche al lavoro svolto:
 
 - Selezionare la branch
@@ -66,5 +67,6 @@ git pull
     - Fare le modifiche
     - Creare i relativi commit `git commit ...`
     - Controllare lo stato del repository `gitg --all`
+    - Eseguire i test
     - Caricare le modifiche sul repository  `git push`
     - Tornare sulla branch `master`: `git checkout master`
