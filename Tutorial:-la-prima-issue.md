@@ -37,7 +37,7 @@ gitg --all
 - Eseguire i test automatici, per controllare di non avere introdotto errori
 ```
 pep8 --exclude=migrations .
-python -Wall manage.py test
+python3 manage.py test
 ```
 Se necessario, fare delle modifiche e creare un nuovo commit. Poi rieseguite i test, ovviamente.
 - Caricare la branch sul repository
