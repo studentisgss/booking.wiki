@@ -5,4 +5,4 @@
 * [[Progettazione]]
 * [[Installazione]]
 * Tutorial:
-    - [La prima issue]((Tutorial:-la-prima-issue))
+    - [[Tutorial:-la-prima-issue]]
