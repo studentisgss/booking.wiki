@@ -11,6 +11,7 @@ git clone https://github.com/studentisgss/booking.git
 ```
 cd booking
 ```
+- Aprire la issue su GitHub e _assegnarla_ a sé stessi, per evitare che due sviluppatori lavorino alla stessa issue due volte inutilmente.
 - Creare una [_branch_](https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches) (scegliere un nome adeguatamente corto)
 ```
 git checkout -b [nome_branch]
