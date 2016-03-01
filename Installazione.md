@@ -12,7 +12,7 @@ Pacchetti deb per python e pip:
 
 Ultima versione di Django (noi usiamo la 1.8.*) tramite pip:
 
-`pip3 install django`
+`make install` oppure `pip3 install -r requirements.txt`
 
 ### Inizializzare il database
 
