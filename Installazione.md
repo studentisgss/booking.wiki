@@ -16,19 +16,20 @@ Ultima versione di Django (noi usiamo la 1.8.*) tramite pip:
 
 ### Inizializzare il database
 
-Eseguire:
+Eseguire `make migrate-db` o i seguenti due comandi:
 
-`python3 manage.py makemigrations`
+    python3 manage.py makemigrations
+    python3 manage.py migrate
 
-`python3 manage.py migrate`
+Eseguire `make populate-db` per caricare i dati di esempio.
 
-Create utente amministratore:
+Create un utente amministratore:
 
-`python3 manage.py createsuperuser`
+    python3 manage.py createsuperuser
 
 ### Avviare il server di sviluppo
 
-`python3 manage.py runserver`
+`make server` oppure `python3 manage.py runserver`
 
 Il server sarà accessibile al link http://127.0.0.1:8000/
 
