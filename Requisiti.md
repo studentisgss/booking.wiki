@@ -7,11 +7,11 @@
 * Autenticazione Shibboleth
 * Avvisi sulla schermata
 * Controllo e avviso per evitare prenotazioni sovrapposte
+* Visualizzazione pagina corso (con prenotazioni)
+* Prenotare aule esterne
 
 ## Extra
 
-* Visualizzazione pagina corso (con prenotazioni)
-* Prenotare aule esterne
 * Prenotazioni tramite richieste studenti (al rappresentante o alla segreteria)
 * Notifica per email
 * Priorità/colorazioni per avvisi
