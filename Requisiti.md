@@ -15,6 +15,7 @@
 * Prenotazioni tramite richieste studenti (al rappresentante o alla segreteria)
 * Notifica per email
 * Priorità/colorazioni per avvisi
+* Tag per le Classi
 
 ## Extra extra
 
