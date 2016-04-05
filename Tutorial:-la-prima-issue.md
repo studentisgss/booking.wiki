@@ -71,3 +71,7 @@ git pull
     - Eseguire i test
     - Caricare le modifiche sul repository  `git push`
     - Tornare sulla branch `master`: `git checkout master`
+
+---
+
+![](https://lh4.googleusercontent.com/-c3uAZYHEZmw/VhIyAB2wMsI/AAAAAAAAZR8/nBy68lO3IWU/w800-h800/In-case-of-fire-git-commit-git-push-DINA4.png)
