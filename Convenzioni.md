@@ -1,6 +1,6 @@
 Usiamo Python versione 3.
 
-Utilizziamo lo stile [PEP 8](https://www.python.org/dev/peps/pep-0008/) per le indentazioni, gli spazi, eccetera.
+Utilizziamo lo stile [PEP 8](https://www.python.org/dev/peps/pep-0008/) per le indentazioni, gli spazi eccetera.
 
 I messaggi dei commit devono essere in imperativo, al presente, in inglese. Completano la frase "If applied, this commit will... [commit message]". [Questa pagina](http://chris.beams.io/posts/git-commit/) offre dei buoni consigli.
 
