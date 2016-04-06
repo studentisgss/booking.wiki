@@ -14,7 +14,7 @@ Ultima versione di Django (noi usiamo la 1.8.*) tramite pip:
 
 `make install` oppure `pip3 install -r requirements.txt`
 
-### Inizializzare il database
+### Preparare il database
 
 Eseguire `make migrate-db` o i seguenti due comandi:
 
