@@ -1,6 +1,6 @@
 ## Documentazione
 
-* [[Convenzioni]] che tutti devono seguire.
+* [[Convenzioni]] da seguire nel progetto.
 * [[Requisiti]]
 * [[Progettazione]]
 * [[Installazione]]
