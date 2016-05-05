@@ -1,27 +1,24 @@
-### Aggiornamento di traduzioni o stringhe nuove in una lingua già inserita ###
-Per estrarre il file .po contenente le stringhe da tradurre nella cartella del progetto dare il comando
+### Aggiornamento di traduzioni ###
+Per aggiornare la traduzione di stringhe già tradotte o per tradurre nuove stringhe in app in cui sono già presenti altre stringhe tradotte dare il comando
 
-`django-admin makemessages`
+`make makemessages`
 
-Nelle cartelle "locale" vengono così creati i file.
+Nelle directory "<app>/locale" vengono così creati i file.
 
 Aprire e tradurre le stringhe (aiutandosi magari con [poedit](https://poedit.net)).
 
 Compilare i file modificati con
 
-`django-admin compilemessages`
+`make compilemessages`
 
 Ora le traduzioni sono attive.
 
 Per ulteriori informazioni guardate la [guida di django](https://docs.djangoproject.com/es/1.9/topics/i18n/translation/#message-files)
 
 
-
-
-
 ## Inserire una nuova lingua ##
-Se bisogna aggiungere una nuova lingua al progetto si deve usare il comando
+Se bisogna aggiungere una nuova lingua al progetto si deve usare il comando o tradurre stringhe di un'app dove non ne sono presenti altre già tradotte:
 
-`django-admin makemessages -l <codice della lingua>`
+`make CODE=<codice della lingua> newlanguage`
 
 Dove il *codice della lingua* è ad esempio *it* o *it-IT* per l'italiano.
