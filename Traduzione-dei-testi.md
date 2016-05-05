@@ -1,3 +1,4 @@
+### Aggiornamento di traduzioni o stringhe nuove in una lingua già inserita ###
 Per estrarre il file .po contenente le stringhe da tradurre nella cartella del progetto dare il comando
 
 `django-admin makemessages`
