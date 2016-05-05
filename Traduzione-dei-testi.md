@@ -16,6 +16,9 @@ Ora le traduzioni sono attive.
 Per ulteriori informazioni guardate la [guida di django](https://docs.djangoproject.com/es/1.9/topics/i18n/translation/#message-files)
 
 
+
+
+
 ## Inserire una nuova lingua ##
 Se bisogna aggiungere una nuova lingua al progetto si deve usare il comando
 
