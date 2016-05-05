@@ -3,7 +3,7 @@ Per aggiornare la traduzione di stringhe già tradotte o per tradurre nuove stri
 
 `make makemessages`
 
-Nelle directory "<app>/locale" vengono così creati i file.
+Nelle directory "*app*/locale" vengono così creati i file.
 
 Aprire e tradurre le stringhe (aiutandosi magari con [poedit](https://poedit.net)).
 
@@ -17,7 +17,7 @@ Per ulteriori informazioni guardate la [guida di django](https://docs.djangoproj
 
 
 ## Inserire una nuova lingua ##
-Se bisogna aggiungere una nuova lingua al progetto si deve usare il comando o tradurre stringhe di un'app dove non ne sono presenti altre già tradotte:
+Se bisogna aggiungere una nuova lingua al progetto o tradurre stringhe di un'app dove non ne sono presenti altre già tradotte si deve usare il comando:
 
 `make CODE=<codice della lingua> newlanguage`
 
