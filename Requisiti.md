@@ -1,4 +1,4 @@
-(Relativi al periodo 2015/2016)
+Relativi al periodo 2015/2016:
 
 ## Top priority
 
