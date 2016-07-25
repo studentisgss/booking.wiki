@@ -74,4 +74,4 @@ git pull
 
 ---
 
-![](https://lh4.googleusercontent.com/-c3uAZYHEZmw/VhIyAB2wMsI/AAAAAAAAZR8/nBy68lO3IWU/w800-h800/In-case-of-fire-git-commit-git-push-DINA4.png)
+[![https://github.com/louim/in-case-of-fire](https://raw.githubusercontent.com/louim/in-case-of-fire/master/in_case_of_fire.png)](https://github.com/louim/in-case-of-fire)
