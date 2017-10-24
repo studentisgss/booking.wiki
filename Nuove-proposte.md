@@ -16,6 +16,7 @@ Secondo me il principale miglioramento sarebbe quello che ho spiegato a voce sia
 - (extra) passando il mouse sui giorni del calendario compare una finestrella che mostra in quali orari del giorno sono prenotati
 
 ## Aggiustamenti minori
+- "Approvato" di default
 - modificare gli attributi delle attività in: classe, nome, professore/i, descrizione
 - allargare il campo descrizione: dal mio punto di vista questo campo potrebbe servire per inserire il programma del corso, quindi sarebbe buona cosa fosse abbastanza grande da contenerlo
 - ordinare le aule per edificio
