@@ -15,12 +15,14 @@ Secondo me il principale miglioramento sarebbe quello che ho spiegato a voce sia
 - sotto i quattro campi summenzionati, il riepilogo di tutte gli eventi, con un pulsante per rimuoverli
 - (extra) passando il mouse sui giorni del calendario compare una finestrella che mostra in quali orari del giorno sono prenotati
 
+_Commento di Daniele:_ questa parte potremmo metterla in cima sopra la lista degli eventi lasciandola che è ora (mettendo eventi extra mostrati alla fine di default a zero). Per funzionare serve JavaScript pesante quindi la metterei hidden e viene mostrata solo se JavaScript è attivo. Jquery datepicker dovrebbe supportare la selezione multipla, al pressione di aggiungi salverei anche in automatico.
+
 ## Aggiustamenti minori
 - "Approvato" di default
-- modificare gli attributi delle attività in: classe, nome, professore/i, descrizione
-- allargare il campo descrizione: dal mio punto di vista questo campo potrebbe servire per inserire il programma del corso, quindi sarebbe buona cosa fosse abbastanza grande da contenerlo
+- modificare il model con gli attributi delle attività in: classe, nome, professore/i, descrizione
+- allargare il campo descrizione: dal mio punto di vista questo campo potrebbe servire per inserire il programma del corso, quindi sarebbe buona cosa fosse abbastanza grande da contenerlo (= farlo diventare un campo text nel model)
 - ordinare le aule per edificio
-- nella pagina di ciascuna aula aggiungere una mappa di Google con la posizione
+- nella pagina di ciascuna aula aggiungere una mappa di Google con la posizione (fattibile con Google maps e JavaScript)
 
 ## Aggiustamenti _davvero poco_ importanti
 - poter scrivere in markdown nella casella della descrizione del corso
