@@ -27,3 +27,4 @@ _Commento di Daniele:_ questa parte potremmo metterla in cima sopra la lista deg
 ## Aggiustamenti _davvero poco_ importanti
 - [X] poter scrivere in markdown nella casella della descrizione del corso. DONE
 - [ ] poter scrivere in markdown il testo degli avvisi (limitato a bold e italic)
+- [ ] feed rss per ogni corso, di modo che gli utenti possano ricevere avvisi per corsi specifici nei giorni in cui ci sono i corsi, con orari e aula
