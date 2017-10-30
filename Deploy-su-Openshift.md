@@ -1,3 +1,9 @@
+## Warning
+
+Dal 30 settembre 2017 Openshift v2 **NON** è più operativo quindi questa guida non è più in uso.
+
+***
+
 Prepara una applicazione `Python3.3` su Openshift (chiamiamola `demo` per ora).
 
 Aggiungi Openshift al repository
