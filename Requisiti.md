@@ -1,5 +1,7 @@
 Relativi al periodo 2015/2016 (per il 2016/2017 devono ancora essere riportati).
 
+Le nuove proposte si trovano nella pagina [Nuove proposte](https://github.com/studentisgss/booking/wiki/Nuove-proposte)
+
 ## Top priority
 
 * Visualizzare Calendario per giorno
