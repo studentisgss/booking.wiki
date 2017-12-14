@@ -10,7 +10,11 @@ Pacchetti deb per python e pip:
 
 `sudo apt-get install python3 python3-pip`
 
-Ultima versione di Django (noi usiamo la 1.8.*) tramite pip:
+Pacchetti deb per Weasyprint:
+
+`sudo apt-get install build-essential python3-dev python3-cffi libcairo2 libpango-1.0-0 libpangocairo-1.0.0 libgdk-pixbuf2.0-0 libffi-dev shared-mime-info`
+
+Ultima versione di Django (noi usiamo la 1.11.*) tramite pip:
 
 `make install` oppure `pip3 install -r requirements.txt`
 
