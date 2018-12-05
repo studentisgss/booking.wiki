@@ -48,9 +48,9 @@ Se necessario, fare delle modifiche e creare un nuovo commit. Poi rieseguite i t
 ```
 git push --set-upstream origin [nome_branch]
 ```
-- Ritornare sulla branch `master`
+- Ritornare sulla branch `development`
 ```
-git checkout master
+git checkout development
 ```
 - Aprire l'[elenco delle branch su Github](https://github.com/studentisgss/booking/branches)
 - Aprire una [_pull request_](https://help.github.com/articles/creating-a-pull-request/) relativa all nuova branch per far vedere agli altri cosa è stato fatto
